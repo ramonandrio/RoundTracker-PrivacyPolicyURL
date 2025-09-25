@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RoundTracker – Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #111; padding: 24px; max-width: 860px; margin: auto; }
+    h1,h2,h3 { line-height: 1.25; }
+    h1 { font-size: 1.9rem; margin-top: 0; }
+    h2 { font-size: 1.35rem; margin-top: 2rem; }
+    h3 { font-size: 1.1rem; margin-top: 1.25rem; }
+    a { color: #0658e5; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .muted { color: #555; }
+    .box { background: #f7f7f8; border: 1px solid #e7e7ea; border-radius: 10px; padding: 12px 16px; }
+    ul { margin-top: 0.5rem; }
+    footer { margin-top: 2rem; font-size: 0.9rem; color: #555; }
+    code { background: #f3f3f3; padding: 1px 4px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+<p class="muted"><em>Last updated: <span id="date"></span></em></p>
+
+<p>RoundTracker (“we”, “us”, or “our”) is a mobile application to log and analyze boxing training sessions. This Privacy Policy explains what information we collect, how we use it, and your choices.</p>
+
+<h2>Summary</h2>
+<div class="box">
+  <ul>
+    <li>We collect account information (name, email) when you sign in with Google or Apple via Firebase Authentication.</li>
+    <li>We store your training sessions in Google Cloud Firestore so you can access them across devices.</li>
+    <li>We use RevenueCat to manage in‑app purchases and Pro entitlements.</li>
+    <li>We use Google AdMob to show ads to free users. With your consent in the EEA/UK, we may personalize ads using your device’s advertising identifier (IDFA).</li>
+    <li>You can withdraw or change consent anytime using the ad privacy options on your device.</li>
+  </ul>
+</div>
+
+<h2>Information We Collect</h2>
+<h3>Account data</h3>
+<p>When you sign in with Google or Apple, Firebase Authentication processes your name, email address, and authentication tokens to create and manage your account.</p>
+
+<h3>Training data</h3>
+<p>When you create, edit, or delete training sessions (e.g., rounds, dates, categories), we store that data in your account in Google Cloud Firestore.</p>
+
+<h3>Purchase data</h3>
+<p>We use RevenueCat to process in‑app purchases and subscriptions (e.g., product identifiers, transaction receipts, entitlement status “Pro”). We do not process or store your full payment card details.</p>
+
+<h3>Advertising & identifiers</h3>
+<p>For free users, we use Google AdMob to display ads. Subject to your consent where required by law (e.g., in the EEA/UK), AdMob may access the device advertising identifier (IDFA) to personalize and measure ads. If you do not consent, you will receive non‑personalized ads.</p>
+
+<h2>How We Use Information</h2>
+<ul>
+  <li>Provide, maintain, and improve RoundTracker and its features.</li>
+  <li>Sync your sessions across devices and restore your history.</li>
+  <li>Manage purchases, subscriptions, and entitlement status.</li>
+  <li>Show ads to free users; where permitted, personalize and measure ads.</li>
+  <li>Protect against fraud, abuse, and violations of our terms.</li>
+</ul>
+
+<h2>Legal Bases (EEA/UK)</h2>
+<ul>
+  <li><strong>Performance of a contract</strong> – to provide the app, save sessions, and manage your Pro subscription.</li>
+  <li><strong>Consent</strong> – for personalized ads and the use of the IDFA via Consent messages (UMP).</li>
+  <li><strong>Legitimate interests</strong> – security, service integrity, and non‑personalized ads.</li>
+</ul>
+
+<h2>Sharing and Service Providers</h2>
+<p>We share information with service providers solely to operate the app:</p>
+<ul>
+  <li><strong>Google Firebase (Authentication, Firestore)</strong> – account and training data storage.</li>
+  <li><strong>RevenueCat</strong> – in‑app purchase processing and entitlement management.</li>
+  <li><strong>Google AdMob (including UMP)</strong> – ad delivery and consent management.</li>
+  <li><strong>Apple Sign in with Apple</strong> – authentication.</li>
+</ul>
+<p>We do not sell your personal information.</p>
+
+<h2>Your Choices</h2>
+<ul>
+  <li><strong>Consent for ads:</strong> In the EEA/UK, a consent form appears on first launch; you can change your choice later in your device’s ad settings.</li>
+  <li><strong>Opt‑out of personalized ads:</strong> Disable “Allow Apps to Request to Track” on iOS or reset your advertising identifier.</li>
+  <li><strong>Access, correction, deletion:</strong> Contact us to request a copy, correction, or deletion of your data, subject to applicable law.</li>
+  <li><strong>Sign‑out:</strong> You can sign out anytime in the app’s menu.</li>
+</ul>
+
+<h2>Data Retention</h2>
+<p>We retain your account and training data for as long as you maintain an account. If you request deletion, we will delete or anonymize your data unless we are required to retain it by law.</p>
+
+<h2>International Transfers</h2>
+<p>We may process data on servers outside your country (e.g., the EU/EEA or the United States). Where applicable, we rely on appropriate safeguards such as Standard Contractual Clauses.</p>
+
+<h2>Children</h2>
+<p>RoundTracker is not directed to children under 13. If you believe a child has provided us personal information, please contact us and we will take appropriate action.</p>
+
+<h2>Contact</h2>
+<p>Email: <a href="mailto:replace-me@yourdomain.com">replace-me@yourdomain.com</a></p>
+
+<h2>Changes to this Policy</h2>
+<p>We may update this Privacy Policy from time to time. We will post the updated version with the “Last updated” date at the top.</p>
+
+<footer>
+  <p>© <span id="year"></span> RoundTracker. All rights reserved.</p>
+  <p class="muted">This document is provided for informational purposes and does not constitute legal advice.</p>
+</footer>
+
+<script>
+  const d = new Date();
+  document.getElementById('date').textContent = d.toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' });
+  document.getElementById('year').textContent = d.getFullYear();
+</script>
+</body>
+</html>
